@@ -1,0 +1,8 @@
+# Local test artifacts — never commit these
+tokens.json
+.component-contracts
+*.local.md
+
+# OS
+.DS_Store
+Thumbs.db
